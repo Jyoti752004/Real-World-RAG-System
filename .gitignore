@@ -1,0 +1,29 @@
+# Environment variables — NEVER push this
+.env
+
+# ChromaDB vector store (large files)
+chroma_db/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# VS Code / IDE
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs.txt
+
+# Output files
+rag_eval_results.csv
+rag_evaluation.png

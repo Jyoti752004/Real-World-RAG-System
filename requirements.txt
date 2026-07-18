@@ -1,0 +1,15 @@
+python-dotenv
+torch
+transformers
+sentence-transformers
+datasets
+chromadb
+langchain
+langchain-community
+langchain-text-splitters
+google-generativeai
+tqdm
+pandas
+numpy
+streamlit
+matplotlib
